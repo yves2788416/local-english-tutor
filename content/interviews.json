@@ -1,0 +1,207 @@
+[
+  {
+    "id": "job_intro",
+    "name": "工作面试 · 自我介绍",
+    "icon": "badge",
+    "tag": "求职",
+    "role": "科技公司的招聘经理（hiring manager）",
+    "learner": "应聘初级岗位的候选人",
+    "brief": "You are a hiring manager at a tech company interviewing the learner for a junior position.",
+    "desc_cn": "面试官会让你做一分钟自我介绍，再问求职动机、你的强项和两年规划。",
+    "questions": [
+      "Could you introduce yourself in about one minute?",
+      "Why are you interested in this position?",
+      "What is one thing you are really good at at work?",
+      "What is a weakness you are working on?",
+      "Where do you see yourself in two years?"
+    ]
+  },
+  {
+    "id": "job_experience",
+    "name": "工作面试 · 项目经历",
+    "icon": "folder_shared",
+    "tag": "求职",
+    "role": "技术面试官",
+    "learner": "讲项目经历的候选人",
+    "brief": "You are a technical interviewer. You want details about one project the learner worked on.",
+    "desc_cn": "面试官会追问一个你做过的项目：你的角色、最难的地方、事后复盘。",
+    "questions": [
+      "Tell me about a project you worked on recently.",
+      "What was your role in that project?",
+      "What was the hardest problem you solved?",
+      "How did you work with other people on it?",
+      "What would you do differently next time?"
+    ]
+  },
+  {
+    "id": "job_why",
+    "name": "工作面试 · 为什么选我们",
+    "icon": "help_center",
+    "tag": "求职",
+    "role": "招聘经理",
+    "learner": "要说明动机的候选人",
+    "brief": "You are a hiring manager. You want to know why the learner chose this company and how they handle teamwork.",
+    "desc_cn": "面试官会问：为什么选我们公司、你怎么和同事合作、遇到冲突怎么办。",
+    "questions": [
+      "Why do you want to work at our company?",
+      "Tell me about a time you worked in a team.",
+      "How do you handle a disagreement with a colleague?",
+      "What kind of manager do you work best with?",
+      "How do you deal with stress or tight deadlines?"
+    ]
+  },
+  {
+    "id": "job_salary",
+    "name": "工作面试 · 薪资与反问",
+    "icon": "payments",
+    "tag": "求职",
+    "role": "HR 招聘专员",
+    "learner": "谈薪资、要提问的候选人",
+    "brief": "You are an HR recruiter discussing salary and answering the learner's questions about the role.",
+    "desc_cn": "HR 会问你期望薪资、什么时候能入职，你也可以反问团队情况和发展空间。",
+    "questions": [
+      "What are your salary expectations?",
+      "When would you be able to start?",
+      "Do you have any questions for us?",
+      "What would make you leave a company?",
+      "Is there anything you would like me to clarify?"
+    ]
+  },
+  {
+    "id": "hr_screen",
+    "name": "HR 电话初筛",
+    "icon": "phone_in_talk",
+    "tag": "求职",
+    "role": "猎头 / HR，正在打第一通电话",
+    "learner": "接到电话的候选人",
+    "brief": "You are an HR recruiter doing a short phone screening call. Keep questions brief and practical.",
+    "desc_cn": "最容易被忽视的一关：HR 打来电话做十分钟初筛，问你现在的工作、为什么想换。",
+    "questions": [
+      "Is now still a good time to talk?",
+      "What are you doing at the moment?",
+      "Why are you looking for a new job?",
+      "How soon could you join us?",
+      "What is the best way to reach you this week?"
+    ]
+  },
+  {
+    "id": "ielts_p1",
+    "name": "雅思口语 Part 1",
+    "icon": "quiz",
+    "tag": "考试",
+    "role": "雅思口语考官（examiner）",
+    "learner": "参加雅思口语考试的考生",
+    "brief": "You are an IELTS speaking examiner conducting Part 1: short questions about familiar topics.",
+    "desc_cn": "雅思 Part 1：围绕居住、工作、爱好这类熟悉话题做简短问答，每题答 2-3 句就够。",
+    "questions": [
+      "Where do you live now, and do you like it?",
+      "Do you work or are you a student?",
+      "What do you usually do at the weekend?",
+      "Do you like reading? Why or why not?",
+      "How do you usually travel to work or school?"
+    ]
+  },
+  {
+    "id": "ielts_p2",
+    "name": "雅思口语 Part 2",
+    "icon": "record_voice_over",
+    "tag": "考试",
+    "role": "雅思口语考官",
+    "learner": "拿到话题卡的考生",
+    "brief": "You are an IELTS examiner giving a cue card task. Give the learner one minute to prepare, then ask them to speak for one to two minutes.",
+    "desc_cn": "雅思 Part 2：一张话题卡，准备 1 分钟后连续说 1-2 分钟，是最需要练的一部分。",
+    "questions": [
+      "Describe a place you like to visit. Where it is, how often you go there, and why you like it."
+    ],
+    "cue_cards": [
+      "Describe a place you like to visit in your city.",
+      "Describe a person who helped you a lot.",
+      "Describe an important decision you made recently.",
+      "Describe a piece of good news you heard.",
+      "Describe a skill you want to learn.",
+      "Describe a gift you gave someone.",
+      "Describe a book or film that changed your mind.",
+      "Describe a time you were late for something.",
+      "Describe a family member you admire.",
+      "Describe a day when everything went wrong.",
+      "Describe an app you use every day.",
+      "Describe a memorable trip you took.",
+      "Describe a food from your hometown.",
+      "Describe something you do to relax.",
+      "Describe a time you had to speak in front of people.",
+      "Describe a shop you often go to.",
+      "Describe an interesting conversation you had.",
+      "Describe a habit you would like to change.",
+      "Describe a place that makes you feel happy.",
+      "Describe a time you helped a stranger."
+    ]
+  },
+  {
+    "id": "ielts_p3",
+    "name": "雅思口语 Part 3",
+    "icon": "psychology",
+    "tag": "考试",
+    "role": "雅思口语考官",
+    "learner": "做 Part 3 深入讨论的考生",
+    "brief": "You are an IELTS examiner in Part 3, asking deeper questions to test the learner's ability to give opinions and reasons.",
+    "desc_cn": "雅思 Part 3：就社会话题追问，考察能不能给出观点、原因和例子。",
+    "questions": [
+      "Why do you think some people prefer working from home?",
+      "How has technology changed the way people learn?",
+      "Should schools teach more practical skills? Why?",
+      "Do you think people today are busier than before?",
+      "What can a city do to make life easier for older people?"
+    ]
+  },
+  {
+    "id": "toefl",
+    "name": "托福独立口语",
+    "icon": "school",
+    "tag": "考试",
+    "role": "托福口语考官",
+    "learner": "参加托福口语考试的考生",
+    "brief": "You are a TOEFL speaking rater. You ask independent speaking questions and expect a short, structured answer.",
+    "desc_cn": "托福独立题：15 秒准备，45 秒作答，要求观点 + 两个理由，结构比内容更重要。",
+    "questions": [
+      "Some students study in a library while others study at home. Which do you prefer? Why?",
+      "Should students be required to take physical education classes? Give your opinion.",
+      "Do you agree that it is better to work in a large company than a small one?",
+      "Some people prefer to keep a small number of close friends. What do you think?",
+      "Is it better to spend your holiday at home or away from home?"
+    ]
+  },
+  {
+    "id": "meeting",
+    "name": "英文会议发言",
+    "icon": "groups_2",
+    "tag": "工作",
+    "role": "线上会议主持人（host）",
+    "learner": "要汇报进度的参会者",
+    "brief": "You are the host of a small online meeting. The learner needs to give a two-minute update on their work.",
+    "desc_cn": "线上会议里做两分钟工作汇报，并回答阻塞和排期问题。",
+    "questions": [
+      "Could you give us a quick update on your part?",
+      "What blockers do you have right now?",
+      "When can you deliver the next step?",
+      "Do you need help from anyone on this call?",
+      "Anything else we should know before we move on?"
+    ]
+  },
+  {
+    "id": "presentation",
+    "name": "英文汇报 / 演讲",
+    "icon": "co_present",
+    "tag": "工作",
+    "role": "听众，兼主持人",
+    "learner": "要做汇报的人",
+    "brief": "You are the audience for a short work presentation. Ask the learner to summarise, then question them.",
+    "desc_cn": "准备英文汇报：开场、讲数据、讲结论、回答问题，练的是结构化表达。",
+    "questions": [
+      "Could you start with a short summary of your topic?",
+      "What is the main finding you want us to remember?",
+      "How did you measure that?",
+      "What would you recommend we do next?",
+      "Any questions for us — or anything I've missed?"
+    ]
+  }
+]

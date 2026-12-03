@@ -1,0 +1,309 @@
+{
+  "replacements": [
+    { "id": "r01", "scene": "寒暄", "level": "A1", "textbook": "How are you?", "natural": "How's it going?", "cn": "最近怎么样？", "note": "How are you 没错，但更像课本。日常见面常用的还有 How's it going? / How are things?" },
+    { "id": "r02", "scene": "寒暄", "level": "A1", "textbook": "I'm fine, thank you. And you?", "natural": "Good, thanks. You?", "cn": "挺好的，谢谢。你呢？", "note": "fine + thank you 的组合在熟人之间显得太正式。回答一句 Good / Pretty good 就够了。" },
+    { "id": "r03", "scene": "寒暄", "level": "A1", "textbook": "Nice to meet you.", "natural": "Good to meet you.", "cn": "很高兴认识你。", "note": "两句都对，Good to meet you 在口语里更顺口、更随意。" },
+    { "id": "r04", "scene": "寒暄", "level": "A1", "textbook": "Good morning, teacher.", "natural": "Morning, Ms. Lee.", "cn": "早上好，李老师。", "note": "英语里不把 teacher 当称呼，用名字或者 Mr./Ms. + 姓。这一条是最容易踩的坑。" },
+    { "id": "r05", "scene": "寒暄", "level": "A2", "textbook": "Long time no see.", "natural": "It's been a while.", "cn": "好久不见了。", "note": "Long time no see 能被听懂，但那是中式直译。母语者更常说 It's been a while / It's been ages。" },
+    { "id": "r06", "scene": "寒暄", "level": "A2", "textbook": "I am very busy recently.", "natural": "I've been swamped lately.", "cn": "我最近忙疯了。", "note": "用现在完成进行时才对（最近一直在）。swamped 比 very busy 更生动。" },
+    { "id": "r07", "scene": "寒暄", "level": "A1", "textbook": "How about you?", "natural": "What about you? / You?", "cn": "你呢？", "note": "反问一句 You? 最省力，也最像母语者。" },
+    { "id": "r08", "scene": "寒暄", "level": "A2", "textbook": "I am working in a company.", "natural": "I work at a company.", "cn": "我在一家公司上班。", "note": "介绍工作时用一般现在时，不需要现在进行时；再说具体点更好：I work at a bank." },
+    { "id": "r09", "scene": "寒暄", "level": "A2", "textbook": "I am a staff.", "natural": "I'm an employee there.", "cn": "我是那里的员工。", "note": "staff 是集体名词，不能加 a 指一个人。要么说 an employee，要么说 I work for them." },
+    { "id": "r10", "scene": "寒暄", "level": "A2", "textbook": "Do you have meal?", "natural": "Have you eaten?", "cn": "你吃饭了吗？", "note": "中式寒暄的直译。英语里问吃饭一般只在真的要请客时用。" },
+
+    { "id": "r11", "scene": "告别", "level": "A1", "textbook": "Goodbye.", "natural": "See you. / See you around.", "cn": "回头见。", "note": "熟人之间 goodbye 有点生硬，See you 最自然；See you around 表示还会常见面。" },
+    { "id": "r12", "scene": "告别", "level": "A2", "textbook": "I must go now.", "natural": "I should get going.", "cn": "我得走了。", "note": "must 语气太硬，should get going 才是自然的客套。" },
+    { "id": "r13", "scene": "告别", "level": "A2", "textbook": "I will go first.", "natural": "I'll head off.", "cn": "我先走了。", "note": "I will go first 是中式直译，母语者听不出“先走一步”的意思，只会觉得奇怪。" },
+    { "id": "r14", "scene": "告别", "level": "A2", "textbook": "Please go ahead.", "natural": "After you.", "cn": "您先请。", "note": "进门、进电梯时让对方先走，用 After you 最地道。" },
+    { "id": "r15", "scene": "告别", "level": "A2", "textbook": "Let's keep in touch.", "natural": "Let's stay in touch.", "cn": "保持联系。", "note": "stay in touch 比 keep 更常用；更随意的说法是 Let's grab coffee sometime." },
+    { "id": "r16", "scene": "告别", "level": "A1", "textbook": "Have a nice day.", "natural": "Have a good one.", "cn": "祝你今天愉快。", "note": "店员、同事道别时的口头禅，比 Have a nice day 更随意自然。" },
+
+    { "id": "r17", "scene": "感谢", "level": "A1", "textbook": "Thank you very much.", "natural": "Thanks a lot.", "cn": "太感谢了。", "note": "very much 偏书面，口语里 thanks a lot / thanks so much 更常用。" },
+    { "id": "r18", "scene": "感谢", "level": "A2", "textbook": "Thank you for your help.", "natural": "Thanks for helping me out.", "cn": "谢谢你帮我这个忙。", "note": "help me out 是“帮我解决具体麻烦”，比 your help 更有温度。" },
+    { "id": "r19", "scene": "感谢", "level": "A2", "textbook": "Really thank you.", "natural": "I really appreciate it.", "cn": "我真的很感谢。", "note": "really thank you 不符合英语习惯，appreciate it 是最常用的一句。" },
+    { "id": "r20", "scene": "感谢", "level": "A2", "textbook": "Thank you for telling me.", "natural": "Thanks for letting me know.", "cn": "谢谢你告诉我。", "note": "let me know 是固定说法，比 tell me 更自然，也更礼貌。" },
+    { "id": "r21", "scene": "感谢", "level": "B1", "textbook": "Thank you for your patience.", "natural": "Thanks for bearing with me.", "cn": "谢谢你耐心等我说完。", "note": "自己解释得比较久时，这句比 your patience 更有人情味。" },
+
+    { "id": "r22", "scene": "道歉", "level": "A1", "textbook": "I am sorry.", "natural": "Sorry about that.", "cn": "抱歉啊。", "note": "为具体的小事道歉加 about that，听起来更像真的在道歉。" },
+    { "id": "r23", "scene": "道歉", "level": "A1", "textbook": "I am late.", "natural": "Sorry I'm late.", "cn": "抱歉我迟到了。", "note": "迟到时直接说 Sorry I'm late，不要先说 I am late 再道歉。" },
+    { "id": "r24", "scene": "道歉", "level": "B1", "textbook": "It is my fault.", "natural": "That's on me.", "cn": "这是我的问题。", "note": "工作中承认错误最常用的一句，短、直接、不推卸。" },
+    { "id": "r25", "scene": "道歉", "level": "A2", "textbook": "I forgot.", "natural": "It slipped my mind.", "cn": "我给忘了。", "note": "比 I forgot 更缓和，也说明不是故意。" },
+    { "id": "r26", "scene": "道歉", "level": "A2", "textbook": "I am sorry to trouble you.", "natural": "Sorry to bother you.", "cn": "不好意思打扰一下。", "note": "搭话、问路前的标准开场白，用 bother 不用 trouble。" },
+
+    { "id": "r27", "scene": "请求", "level": "A2", "textbook": "Please help me.", "natural": "Could you give me a hand?", "cn": "能帮我一下吗？", "note": "give me a hand 是“搭把手”，比 help me 更轻、更客气。" },
+    { "id": "r28", "scene": "请求", "level": "A2", "textbook": "Can you repeat?", "natural": "Sorry, could you say that again?", "cn": "不好意思，你能再说一遍吗？", "note": "repeat 单独用有点生硬。这一句是听懂英语最关键的一句，一定要说顺。" },
+    { "id": "r29", "scene": "请求", "level": "A2", "textbook": "Please speak slowly.", "natural": "Could you slow down a bit?", "cn": "你能说慢一点吗？", "note": "slow down 是母语者的说法，a bit 让语气更客气。" },
+    { "id": "r30", "scene": "请求", "level": "A2", "textbook": "I want to ask a question.", "natural": "Quick question.", "cn": "问个小问题。", "note": "会议、课堂上最常用的一句，两个词就说完了。" },
+    { "id": "r31", "scene": "请求", "level": "A1", "textbook": "Please wait.", "natural": "Just a sec.", "cn": "稍等一下。", "note": "Just a sec / Hang on a moment 是真正会说出口的。“Please wait”像系统提示音。" },
+    { "id": "r32", "scene": "请求", "level": "A2", "textbook": "Give me your phone number.", "natural": "Could I have your number?", "cn": "能给我你的号码吗？", "note": "祈使句直接要东西太生硬，用 Could I have... 就自然了。" },
+    { "id": "r33", "scene": "请求", "level": "B1", "textbook": "Can I use your pen?", "natural": "Mind if I use your pen?", "cn": "介意我用一下你的笔吗？", "note": "Mind if I... 是英语里最好用的请求句型之一，借东西、开窗、坐下都能套。" },
+
+    { "id": "r34", "scene": "拒绝", "level": "A1", "textbook": "No.", "natural": "I'm good, thanks.", "cn": "不用了，谢谢。", "note": "别人递东西时，直接说 No 会显得冷淡。I'm good, thanks 是标准拒绝方式。" },
+    { "id": "r35", "scene": "拒绝", "level": "A2", "textbook": "I don't want it.", "natural": "I'd rather not, thanks.", "cn": "我还是算了吧，谢谢。", "note": "I'd rather not 是委婉拒绝的固定说法，比 don't want 礼貌得多。" },
+    { "id": "r36", "scene": "拒绝", "level": "A2", "textbook": "I can't come.", "natural": "I can't make it.", "cn": "我来不了。", "note": "make it 是“能到场”，约会、会议、聚会都用它。" },
+    { "id": "r37", "scene": "拒绝", "level": "B1", "textbook": "I am busy.", "natural": "I'm tied up right now.", "cn": "我现在走不开。", "note": "tied up 形象又自然；干巴巴的 I'm busy 容易显得敷衍。" },
+    { "id": "r38", "scene": "拒绝", "level": "B1", "textbook": "Not possible.", "natural": "That's not going to work for me.", "cn": "这个我这边不太行。", "note": "work for me 是商务场景拒绝的最佳说法，不否定对方的人，只否定方案。" },
+    { "id": "r39", "scene": "拒绝", "level": "A2", "textbook": "I will think about it.", "natural": "Let me think about it and get back to you.", "cn": "我想想，回头答复你。", "note": "加上 get back to you，别人才知道你会回复，不然听起来像推脱。" },
+
+    { "id": "r40", "scene": "同意", "level": "A2", "textbook": "I agree.", "natural": "I'm with you on that.", "cn": "这点我同意你。", "note": "I agree 语法没错，但口语里 I'm with you / That works for me 更常出现。" },
+    { "id": "r41", "scene": "同意", "level": "A1", "textbook": "OK.", "natural": "Sounds good.", "cn": "听着不错。", "note": "约时间、答应方案时，Sounds good / Works for me 比 OK 信息量更大。" },
+    { "id": "r42", "scene": "同意", "level": "A2", "textbook": "You are right.", "natural": "Good point.", "cn": "说得对。", "note": "讨论中认可对方，Good point 比 You are right 更像母语者。" },
+
+    { "id": "r43", "scene": "不同意", "level": "B1", "textbook": "I don't agree.", "natural": "I see your point, but...", "cn": "我理解你的意思，不过……", "note": "英语里反驳之前先肯定一下，是必须的社交润滑剂。" },
+    { "id": "r44", "scene": "不同意", "level": "B1", "textbook": "You are wrong.", "natural": "I'm not sure that's quite right.", "cn": "我觉得这个不太对。", "note": "直接说对方错会被认为很没礼貌。用 I'm not sure... 把判断变成自己的不确定。" },
+    { "id": "r45", "scene": "不同意", "level": "A2", "textbook": "No, it's not.", "natural": "Actually, I don't think so.", "cn": "其实我觉得不是。", "note": "Actually 开头会让否定柔和很多，这是英语里最实用的三个音节。" },
+    { "id": "r46", "scene": "不同意", "level": "B1", "textbook": "That's a bad idea.", "natural": "I'm not sure that's the best way to go.", "cn": "我不太确定这是最好的方向。", "note": "否定方案比否定想法更容易被接受，特别是对上级。" },
+
+    { "id": "r47", "scene": "表达观点", "level": "A2", "textbook": "I think it is good.", "natural": "I think it's really good.", "cn": "我觉得挺好的。", "note": "口语里必须缩写（it's），并且加一个程度副词，否则听起来像机器。" },
+    { "id": "r48", "scene": "表达观点", "level": "B1", "textbook": "In my opinion, ...", "natural": "For me, ...", "cn": "对我来说……", "note": "In my opinion 是作文用语，口语里一句 For me 就够了。" },
+    { "id": "r49", "scene": "表达观点", "level": "B1", "textbook": "It is very important.", "natural": "It really matters.", "cn": "这真的很重要。", "note": "matter 当动词用，比 very important 更有分量，也更像母语者。" },
+    { "id": "r50", "scene": "表达观点", "level": "A2", "textbook": "I like it very much.", "natural": "I'm really into it.", "cn": "我特别喜欢。", "note": "be into 是表达喜欢的常用结构：into cooking / into jazz。" },
+    { "id": "r51", "scene": "表达观点", "level": "A2", "textbook": "I don't like it.", "natural": "It's not really my thing.", "cn": "这不是我的菜。", "note": "拒绝自己喜欢的东西时，这一句既表达清楚又不伤人。" },
+    { "id": "r52", "scene": "表达观点", "level": "B1", "textbook": "As we all know, ...", "natural": "We all know...", "cn": "大家都知道……", "note": "As we all know 是很重的套话，母语者演讲都不太用了。直接说就行。" },
+
+    { "id": "r53", "scene": "不确定", "level": "A2", "textbook": "I don't know.", "natural": "I'm not sure, to be honest.", "cn": "说实话我不太确定。", "note": "I don't know 听起来像不想管；加 to be honest 就变成真诚了。" },
+    { "id": "r54", "scene": "不确定", "level": "A2", "textbook": "Maybe.", "natural": "I'm not 100% sure.", "cn": "我不太确定。", "note": "Maybe 有时显得敷衍，说清楚“不确定到什么程度”更可信。" },
+    { "id": "r55", "scene": "不确定", "level": "B1", "textbook": "Wait, let me think.", "natural": "Let me think for a second.", "cn": "让我想一下。", "note": "被问住时用这句争取时间，比沉默或 Wait 都体面。" },
+    { "id": "r56", "scene": "不确定", "level": "B1", "textbook": "I can't remember.", "natural": "I can't remember off the top of my head.", "cn": "我一时想不起来。", "note": "off the top of my head 意思是“不查资料随口说”，很地道。" },
+
+    { "id": "r57", "scene": "点餐购物", "level": "A1", "textbook": "I want a coffee.", "natural": "Could I get a coffee?", "cn": "我要一杯咖啡。", "note": "点单几乎不说 I want，一律 Could I get / I'll have。" },
+    { "id": "r58", "scene": "点餐购物", "level": "A1", "textbook": "How much?", "natural": "How much is this?", "cn": "这个多少钱？", "note": "只说 How much 会有点突兀，把主语补上就完整了。" },
+    { "id": "r59", "scene": "点餐购物", "level": "A2", "textbook": "Too expensive.", "natural": "That's a bit pricey.", "cn": "有点贵。", "note": "a bit pricey 是英美人抱怨价格的标准说法，比 expensive 温和。" },
+    { "id": "r60", "scene": "点餐购物", "level": "A2", "textbook": "Give me a discount.", "natural": "Any chance of a discount?", "cn": "能便宜点吗？", "note": "祈使句要折扣很强势，Any chance of... 是讨价还价的标准礼貌句。" },
+    { "id": "r61", "scene": "点餐购物", "level": "A2", "textbook": "I want to return this.", "natural": "I'd like to return this, if that's okay.", "cn": "我想退一下这个，可以吗？", "note": "退货本来就让店家不舒服，加一句 if that's okay 会顺利很多。" },
+    { "id": "r62", "scene": "点餐购物", "level": "A1", "textbook": "Do you have cheaper one?", "natural": "Do you have anything cheaper?", "cn": "有便宜一点的吗？", "note": "固定说法是 anything cheaper，不是 cheaper one。" },
+
+    { "id": "r63", "scene": "出行", "level": "A2", "textbook": "Where is the toilet?", "natural": "Where's the restroom?", "cn": "洗手间在哪？", "note": "美式说 restroom，英式说 toilet / loo。餐厅里问 toilet 不算错，但 restroom 更得体。" },
+    { "id": "r64", "scene": "出行", "level": "A2", "textbook": "I am lost.", "natural": "I think I've taken a wrong turn.", "cn": "我好像走错路了。", "note": "比 I'm lost 更有画面感，也更容易引出别人的帮助。" },
+    { "id": "r65", "scene": "出行", "level": "A1", "textbook": "How to go to the station?", "natural": "How do I get to the station from here?", "cn": "从这里怎么去车站？", "note": "How to... 不是完整句子，问路一定要用 How do I get to..." },
+    { "id": "r66", "scene": "出行", "level": "A2", "textbook": "Stop here.", "natural": "Could you pull over here?", "cn": "就停这儿吧。", "note": "打车要说 pull over，这是司机一听就懂的行话。" },
+    { "id": "r67", "scene": "出行", "level": "A2", "textbook": "I want to go to the airport.", "natural": "Could you take me to the airport?", "cn": "麻烦送我去机场。", "note": "上车对司机说话用 Could you take me to... 最自然。" },
+
+    { "id": "r68", "scene": "电话", "level": "B1", "textbook": "Who are you?", "natural": "Who's calling, please?", "cn": "请问是哪位？", "note": "接电话问对方身份，一定要用 Who's calling，直接问 Who are you 很失礼。" },
+    { "id": "r69", "scene": "电话", "level": "A2", "textbook": "I am Wei.", "natural": "This is Wei speaking.", "cn": "我是伟。", "note": "电话里介绍自己用 This is...，不说 I am..." },
+    { "id": "r70", "scene": "电话", "level": "A2", "textbook": "I can't hear you.", "natural": "Sorry, you're breaking up.", "cn": "不好意思，你那边断断续续的。", "note": "信号不好就用 break up，是电话专属说法。" },
+    { "id": "r71", "scene": "电话", "level": "A2", "textbook": "Call me later.", "natural": "Can I call you back?", "cn": "我回头打给你行吗？", "note": "主动说 call you back 比让对方 later 再打更礼貌。" },
+
+    { "id": "r72", "scene": "工作", "level": "A2", "textbook": "I am doing a project.", "natural": "I'm working on a project.", "cn": "我在做一个项目。", "note": "work on 才是“手上正在推进”，do a project 听起来只是参与。" },
+    { "id": "r73", "scene": "工作", "level": "A2", "textbook": "I will finish it.", "natural": "I'll get it done.", "cn": "我会搞定的。", "note": "get it done 带着承诺的底气，比 I will finish 更有执行力。" },
+    { "id": "r74", "scene": "工作", "level": "B1", "textbook": "Please check.", "natural": "Could you take a look at this?", "cn": "你能看一下这个吗？", "note": "check 太笼统，take a look 才是请人“帮看一眼”的日常说法。" },
+    { "id": "r75", "scene": "工作", "level": "B1", "textbook": "Let's discuss.", "natural": "Let's talk it through.", "cn": "我们过一遍吧。", "note": "discuss 偏正式，talk it through 是“把事情从头捋一遍”，会议里很常用。" },
+    { "id": "r76", "scene": "工作", "level": "A2", "textbook": "Sorry for the delay.", "natural": "Sorry for the hold-up.", "cn": "抱歉耽搁了。", "note": "hold-up 指“被卡住的时间”，比 delay 更有同理心。" },
+    { "id": "r77", "scene": "工作", "level": "A2", "textbook": "I don't have time.", "natural": "I'm swamped right now.", "cn": "我现在忙得不可开交。", "note": "直接说没时间会显得推脱，说 swamped 是陈述事实，对方更体谅。" },
+    { "id": "r78", "scene": "工作", "level": "A2", "textbook": "It is done.", "natural": "It's all set.", "cn": "都弄好了。", "note": "all set 意思是“一切都安排妥当”，是美国人最爱的收尾句之一。" },
+    { "id": "r79", "scene": "工作", "level": "B1", "textbook": "I have a question.", "natural": "Can I ask a quick question?", "cn": "我能问个小问题吗？", "note": "加 quick 让提问不那么有压迫感，会议里特别有用。" },
+
+    { "id": "r80", "scene": "情绪", "level": "A2", "textbook": "I am very tired.", "natural": "I'm worn out.", "cn": "我累瘫了。", "note": "worn out / exhausted 比 very tired 更有程度感。" },
+    { "id": "r81", "scene": "情绪", "level": "A1", "textbook": "I am hungry.", "natural": "I'm starving.", "cn": "我饿死了。", "note": "口语里说饿了基本都用 starving，夸张但自然。" },
+    { "id": "r82", "scene": "情绪", "level": "A2", "textbook": "I am happy.", "natural": "That made my day.", "cn": "这让我开心了一整天。", "note": "make my day 是“点亮了我一天”，比 I'm happy 生动得多。" },
+    { "id": "r83", "scene": "情绪", "level": "B1", "textbook": "I am sad.", "natural": "I'm feeling a bit down.", "cn": "我有点低落。", "note": "a bit down 是英美人描述心情的常用说法，比 sad 更日常。" },
+    { "id": "r84", "scene": "情绪", "level": "B1", "textbook": "I am nervous.", "natural": "I've got butterflies.", "cn": "我心里直打鼓。", "note": "butterflies (in my stomach) 形容紧张，面试、演讲前特别常用。" },
+    { "id": "r85", "scene": "情绪", "level": "A2", "textbook": "It is delicious.", "natural": "This is really good.", "cn": "这个真好吃。", "note": "母语者夸食物最常说 good / amazing，delicious 反而有点书面。" },
+
+    { "id": "r86", "scene": "回应", "level": "A1", "textbook": "Really?", "natural": "Seriously? / No way!", "cn": "真的假的？", "note": "听到意外的事，Seriously 和 No way 是条件反射般的反应。" },
+    { "id": "r87", "scene": "回应", "level": "A1", "textbook": "Me too.", "natural": "Same here.", "cn": "我也一样。", "note": "赞同对方说过的话，Same here 比 Me too 更利落。" },
+    { "id": "r88", "scene": "回应", "level": "A1", "textbook": "I see.", "natural": "Got it.", "cn": "明白了。", "note": "I see 有点书面，Got it 才是听到说明后的第一反应。" },
+    { "id": "r89", "scene": "回应", "level": "A2", "textbook": "It doesn't matter.", "natural": "No big deal.", "cn": "没事儿。", "note": "别人道歉时说 No big deal / It's fine，比 It doesn't matter 更自然。" },
+    { "id": "r90", "scene": "回应", "level": "A1", "textbook": "Don't worry.", "natural": "No worries.", "cn": "别担心。", "note": "No worries 现在几乎是万能回复，等于“没关系/没问题”。" },
+    { "id": "r91", "scene": "回应", "level": "B1", "textbook": "I'm sorry to hear that.", "natural": "That's rough.", "cn": "这也太难了。", "note": "听到别人倒霉时的共情，That's rough / That sucks 更真实。" }
+  ],
+
+  "functions": [
+    {
+      "id": "f01",
+      "name": "没听清，请对方再说一遍",
+      "cn": "听力跟不上时最该练的一组，一定要说顺",
+      "items": [
+        { "en": "Sorry, could you say that again?", "cn": "不好意思，你能再说一遍吗？", "usage": "最万能，任何场合都能用。" },
+        { "en": "Sorry, what was that?", "cn": "不好意思，你刚说什么？", "usage": "更随意，适合朋友同事。" },
+        { "en": "Could you slow down a bit?", "cn": "你能说慢一点吗？", "usage": "对方说得太快时说。" },
+        { "en": "I didn't quite catch that.", "cn": "我没太听清。", "usage": "比 I don't understand 更礼貌，意思是听清了但没抓住。" },
+        { "en": "Sorry, I'm not following.", "cn": "抱歉，我没跟上。", "usage": "对方讲得太复杂、逻辑没跟上的时候。" },
+        { "en": "How do you spell that?", "cn": "怎么拼？", "usage": "听到人名、地名、邮箱时必用。" },
+        { "en": "Could you write that down for me?", "cn": "能帮我写下来吗？", "usage": "地址、号码这类信息。" }
+      ]
+    },
+    {
+      "id": "f02",
+      "name": "还没听懂，确认意思",
+      "cn": "听起来像懂、其实不确定的时候用",
+      "items": [
+        { "en": "So you mean...?", "cn": "所以你的意思是……？", "usage": "把理解复述一遍让对方确认，最有效。" },
+        { "en": "Just to be clear, ...", "cn": "我确认一下……", "usage": "工作中最重要的一句，避免背锅。" },
+        { "en": "Does that mean I need to...?", "cn": "这是不是说我要……？", "usage": "把模糊的指令问具体。" },
+        { "en": "What do you mean by that?", "cn": "你这话什么意思？", "usage": "注意语气，配合微笑使用。" },
+        { "en": "Am I getting this right?", "cn": "我理解得对吗？", "usage": "轻松一点，适合讨论。" }
+      ]
+    },
+    {
+      "id": "f03",
+      "name": "打招呼与寒暄",
+      "cn": "从见面到开始聊的第一分钟",
+      "items": [
+        { "en": "How's it going?", "cn": "最近怎么样？", "usage": "最常用的非正式问候。" },
+        { "en": "How have you been?", "cn": "你最近过得怎么样？", "usage": "有一阵没见的朋友。" },
+        { "en": "What have you been up to?", "cn": "最近在忙什么？", "usage": "比 How are you 更能聊出内容。" },
+        { "en": "Long time no see — it's been a while.", "cn": "好久不见。", "usage": "半开玩笑地说也行。" },
+        { "en": "It's so nice out today, isn't it?", "cn": "今天天气真好，是吧？", "usage": "英美人最爱的破冰话题。" },
+        { "en": "How's work?", "cn": "工作怎么样？", "usage": "同事之间。" }
+      ]
+    },
+    {
+      "id": "f04",
+      "name": "委婉拒绝",
+      "cn": "不想去、不想做，但又不想得罪人",
+      "items": [
+        { "en": "I'd love to, but I can't make it.", "cn": "我很想去，但实在去不了。", "usage": "先肯定再拒绝，最不容易得罪人。" },
+        { "en": "I'm good, thanks.", "cn": "不用了，谢谢。", "usage": "别人递东西、请客时。" },
+        { "en": "That's not really my thing.", "cn": "这不是我的菜。", "usage": "拒绝活动本身，而不是拒绝人。" },
+        { "en": "Can I take a rain check?", "cn": "改天行吗？", "usage": "很地道的一句，对方会觉得你想去只是这次不行。" },
+        { "en": "I'm swamped this week — maybe next week?", "cn": "这周忙疯了，下周行吗？", "usage": "给个替代方案，比单纯拒绝好。" },
+        { "en": "Let me check my schedule and get back to you.", "cn": "我看下日程再答复你。", "usage": "还没想好时拖一下。" }
+      ]
+    },
+    {
+      "id": "f05",
+      "name": "提出请求",
+      "cn": "请别人帮忙的礼貌程度",
+      "items": [
+        { "en": "Could you give me a hand?", "cn": "能帮我一下吗？", "usage": "体力活、小事。" },
+        { "en": "Would you mind sending that again?", "cn": "能麻烦你再发一次吗？", "usage": "Would you mind + doing，最礼貌。" },
+        { "en": "Any chance you could...?", "cn": "有没有可能……？", "usage": "对方可能很忙时，给对方台阶。" },
+        { "en": "I was wondering if you could...", "cn": "我在想能不能请你……", "usage": "邮件和正式场合。" },
+        { "en": "Mind if I sit here?", "cn": "我坐这行吗？", "usage": "极简请求句型，适用于各种场合。" },
+        { "en": "Could I borrow a pen for a second?", "cn": "能借我支笔吗？", "usage": "借东西的标准说法。" }
+      ]
+    },
+    {
+      "id": "f06",
+      "name": "表达不确定",
+      "cn": "不知道也别愣着，话说圆",
+      "items": [
+        { "en": "I'm not sure, to be honest.", "cn": "说实话我不太确定。", "usage": "最安全的一句。" },
+        { "en": "I couldn't say for sure.", "cn": "我说不准。", "usage": "比 I don't know 更成熟。" },
+        { "en": "Off the top of my head, I'd say...", "cn": "随口说的话，我觉得……", "usage": "先给个大概答案，再说明不精确。" },
+        { "en": "Let me double-check and get back to you.", "cn": "我核实一下再回复你。", "usage": "工作场景最保险。" },
+        { "en": "It depends.", "cn": "要看情况。", "usage": "万能答案，但一定要接一句解释。" },
+        { "en": "I could be wrong, but...", "cn": "我可能记错了，不过……", "usage": "降低风险的说法。" }
+      ]
+    },
+    {
+      "id": "f07",
+      "name": "客气地表示不同意见",
+      "cn": "英文里反驳的艺术：先同意，再转折",
+      "items": [
+        { "en": "I see your point, but...", "cn": "我明白你的意思，不过……", "usage": "最标准的软反驳。" },
+        { "en": "I'm not sure that's quite right.", "cn": "我不太确定这个对不对。", "usage": "对事不对人。" },
+        { "en": "That's true, although...", "cn": "这确实，不过……", "usage": "承认一部分，再提出另一面。" },
+        { "en": "Fair enough, though I still think...", "cn": "有道理，不过我还是觉得……", "usage": "Fair enough 表示“算你有理”，然后继续。" },
+        { "en": "Can I offer another angle?", "cn": "我能从另一个角度说说吗？", "usage": "会议上换视角，很有分寸。" },
+        { "en": "I'd push back on that a little.", "cn": "这点我想稍微反驳一下。", "usage": "职场里表达强烈但专业的异议。" }
+      ]
+    },
+    {
+      "id": "f08",
+      "name": "道歉与补救",
+      "cn": "出问题时怎么说，决定别人怎么看你",
+      "items": [
+        { "en": "Sorry about that — that's on me.", "cn": "抱歉，这是我的问题。", "usage": "承认得干脆，反而加分。" },
+        { "en": "I messed up. Let me fix it.", "cn": "我搞砸了，我来补救。", "usage": "立刻给出解决动作。" },
+        { "en": "Sorry for the short notice.", "cn": "抱歉临时通知。", "usage": "临时改时间、取消时的必备句。" },
+        { "en": "I should have checked first.", "cn": "我应该先确认的。", "usage": "should have + 过去分词，反思的固定说法。" },
+        { "en": "It won't happen again.", "cn": "不会再发生了。", "usage": "承诺慎重使用，说了要做到。" },
+        { "en": "Thanks for bearing with me.", "cn": "谢谢你包容我。", "usage": "过程拖沓、讲得久之后的收尾。" }
+      ]
+    },
+    {
+      "id": "f09",
+      "name": "聊天时接话",
+      "cn": "不让对话掉地上的几个短句",
+      "items": [
+        { "en": "Right? / Exactly.", "cn": "对吧！/ 就是。", "usage": "强烈赞同。" },
+        { "en": "Oh really? What happened?", "cn": "真的？后来呢？", "usage": "最有效的追问。" },
+        { "en": "That's wild.", "cn": "这也太离谱了。", "usage": "听到离谱的事。" },
+        { "en": "Fair enough.", "cn": "有道理。", "usage": "不完全同意但接受。" },
+        { "en": "Tell me more.", "cn": "再说说。", "usage": "简单好用，让对方继续讲。" },
+        { "en": "Hang on — do you mean...?", "cn": "等等，你是说……？", "usage": "打断并确认，很有对话感。" },
+        { "en": "I know, right?", "cn": "可不是嘛！", "usage": "表达强烈共鸣，非常口语。" }
+      ]
+    },
+    {
+      "id": "f10",
+      "name": "结束对话",
+      "cn": "怎么自然地把天聊完",
+      "items": [
+        { "en": "Anyway, I should get going.", "cn": "那，我得走了。", "usage": "Anyway 是自然的收尾信号。" },
+        { "en": "It was great catching up.", "cn": "很高兴聊了这么久。", "usage": "熟人重逢后的告别。" },
+        { "en": "Let's do this again soon.", "cn": "我们再约。", "usage": "比 See you 真诚。" },
+        { "en": "I'll let you get back to it.", "cn": "不打扰你了。", "usage": "对方在忙时最得体。" },
+        { "en": "Say hi to your family for me.", "cn": "替我问候你家人。", "usage": "英文里也会这么说，很温暖。" },
+        { "en": "Have a good one.", "cn": "祝你今天顺利。", "usage": "万能道别。" }
+      ]
+    },
+    {
+      "id": "f11",
+      "name": "电话与线上会议",
+      "cn": "看不见对方时，全靠这几句话",
+      "items": [
+        { "en": "This is Wei speaking.", "cn": "我是伟。", "usage": "报名不用 I am。" },
+        { "en": "Who's calling, please?", "cn": "请问是哪位？", "usage": "接电话问身份。" },
+        { "en": "Could you hold on a second?", "cn": "能稍等吗？", "usage": "要找资料时。" },
+        { "en": "Sorry, you're breaking up.", "cn": "不好意思，信号不好。", "usage": "断断续续时说。" },
+        { "en": "Can you hear me okay?", "cn": "能听到我说话吗？", "usage": "线上会议开场。" },
+        { "en": "You're on mute.", "cn": "你静音了。", "usage": "开会最常说的一句话。" },
+        { "en": "Let me share my screen.", "cn": "我共享一下屏幕。", "usage": "会议必备。" }
+      ]
+    },
+    {
+      "id": "f12",
+      "name": "表达感谢",
+      "cn": "从一句谢谢到一段真诚的感谢",
+      "items": [
+        { "en": "Thanks a lot.", "cn": "多谢。", "usage": "日常最常用。" },
+        { "en": "I really appreciate it.", "cn": "我真的很感谢。", "usage": "对方帮了大忙时。" },
+        { "en": "That's really kind of you.", "cn": "你人真好。", "usage": "收到帮助或礼物。" },
+        { "en": "Thanks for looking out for me.", "cn": "谢谢你照应我。", "usage": "同事帮你挡了一下时。" },
+        { "en": "I owe you one.", "cn": "我欠你一个人情。", "usage": "很地道，熟人间常用。" },
+        { "en": "Thanks for having me.", "cn": "谢谢你们的招待。", "usage": "做客离开时。" }
+      ]
+    }
+  ],
+
+  "reductions": [
+    { "written": "going to", "spoken": "gonna", "note": "表示将来时，几乎从不读全。", "example": "I'm gonna call you later." },
+    { "written": "want to", "spoken": "wanna", "note": "口语必备，但正式场合别用。", "example": "Do you wanna grab coffee?" },
+    { "written": "got to / have got to", "spoken": "gotta", "note": "表示“必须”。", "example": "I gotta go." },
+    { "written": "kind of / sort of", "spoken": "kinda / sorta", "note": "表示“有点”，是极高频的填充词。", "example": "It's kinda cold today." },
+    { "written": "let me", "spoken": "lemme", "note": "连读成 lemme，很随意。", "example": "Lemme check." },
+    { "written": "give me", "spoken": "gimme", "note": "同上，日常对话里很常见。", "example": "Gimme a second." },
+    { "written": "because", "spoken": "'cause", "note": "口语里常只发后半截。", "example": "I'm late 'cause of the traffic." },
+    { "written": "what are you", "spoken": "whatcha", "note": "快速连读的结果。", "example": "Whatcha doing?" },
+    { "written": "what did you", "spoken": "whaddaya", "note": "语速快时几乎听不出原形。", "example": "Whaddaya say?" },
+    { "written": "come on", "spoken": "c'mon", "note": "催促、鼓励。", "example": "C'mon, we're late." },
+    { "written": "a lot of", "spoken": "a lotta", "note": "t 被吃掉。", "example": "That's a lotta work." },
+    { "written": "out of", "spoken": "outta", "note": "t 被吃掉。", "example": "We're outta milk." },
+    { "written": "see you", "spoken": "see ya", "note": "告别。", "example": "See ya tomorrow." },
+    { "written": "don't know", "spoken": "dunno", "note": "非常口语，慎用在正式场合。", "example": "I dunno, maybe." },
+    { "written": "and", "spoken": "/ən/ 或 /n/", "note": "弱读，几乎听不到 d。", "example": "bread 'n butter" },
+    { "written": "to", "spoken": "/tə/", "note": "介词 to 永远弱读，不会读成 /tuː/。", "example": "I'm going to work." },
+    { "written": "for", "spoken": "/fə/", "note": "弱读成 schwa。", "example": "This is for you." },
+    { "written": "of", "spoken": "/əv/ 或 /ə/", "note": "a cup of tea 里的 of 很轻。", "example": "a cup o' tea" },
+    { "written": "can", "spoken": "/kən/", "note": "肯定句的 can 是弱读，否定 can't 反而重读——这是听力最坑的一点。", "example": "I can do it." },
+    { "written": "them", "spoken": "/əm/", "note": "tell them 听起来像 tell 'em。", "example": "Tell 'em I said hi." }
+  ],
+
+  "shadowing": [
+    { "text": "Hey, what's up? I haven't seen you in ages.", "cn": "嗨，最近怎么样？好久没见你了。", "tip": "what's up 连读成 /wʌtsʌp/，haven't seen you 里 t 和 y 连成 /tʃ/。" },
+    { "text": "I'm gonna grab a coffee. You want anything?", "cn": "我去买杯咖啡，你要带点什么吗？", "tip": "gonna 弱读，want anything 连成 /wɑnəθɪŋ/。" },
+    { "text": "Could you say that again? I didn't quite catch it.", "cn": "你能再说一遍吗？我没太听清。", "tip": "didn't 的 t 几乎不发音，catch it 连读 /kætʃɪt/。" },
+    { "text": "I'd love to, but I'm kind of tied up tonight.", "cn": "我很想去，不过我今晚有点走不开。", "tip": "I'd 的 d 很轻，kind of 读成 kinda。" },
+    { "text": "Let me check my schedule and get back to you.", "cn": "我看下日程再答复你。", "tip": "let me 连成 lemme，get back to you 一气呵成。" },
+    { "text": "Sorry about that — that's on me.", "cn": "抱歉，这是我的问题。", "tip": "重音在 that's on ME，语速要快。" },
+    { "text": "What do you mean by that?", "cn": "你这话什么意思？", "tip": "What do you 连成 whaddaya。" },
+    { "text": "I'm not sure, to be honest.", "cn": "说实话我不太确定。", "tip": "to be honest 常缩成 t'be honest，语调往下走。" },
+    { "text": "Anyway, I should get going. It was great catching up.", "cn": "那，我得走了。聊得很开心。", "tip": "Anyway 是收尾信号，get going 连读。" },
+    { "text": "You're on mute — can you hear me okay?", "cn": "你静音了，能听到我说话吗？", "tip": "You're on 连读成 /jərɑn/，hear me 连读。" },
+    { "text": "Any chance you could send that over by Friday?", "cn": "有没有可能周五前发给我？", "tip": "could 的 d 被吞掉，by Friday 重音在 FRI。" },
+    { "text": "Fair enough. I see your point, but I'm not sure it'll work.", "cn": "有道理，我明白你的意思，但我不确定能行。", "tip": "Fair enough 语调轻快，it'll 缩成 /ɪdl/。" }
+  ]
+}

@@ -1,0 +1,264 @@
+[
+ {
+  "id": "my-commute",
+  "title": "My Commute",
+  "title_cn": "我的通勤路上",
+  "level": "A1",
+  "tag": "日常生活",
+  "paragraphs": [
+   "I take the bus every day to work. It takes about 40 minutes. I like to read a book on the bus.",
+   "Sometimes, the bus is very crowded. People stand and talk. It's not always comfortable.",
+   "I like my commute because I can listen to music and relax. It helps me start my day well."
+  ]
+ },
+ {
+  "id": "my-first-time-cooking",
+  "title": "My First Time Cooking",
+  "title_cn": "第一次做饭",
+  "level": "A1",
+  "tag": "日常生活",
+  "paragraphs": [
+   "My mom taught me how to cook rice for the first time. It was last Sunday.",
+   "I put the rice in a pot and added water. I turned on the stove and waited. It took 20 minutes.",
+   "The rice was a bit dry. But my mom said it was good. I felt proud and happy."
+  ]
+ },
+ {
+  "id": "going-to-the-supermarket-on-the-weekend",
+  "title": "Going to the Supermarket on the Weekend",
+  "title_cn": "周末去超市",
+  "level": "A1",
+  "tag": "日常生活",
+  "paragraphs": [
+   "On Saturdays, I go to the supermarket with my family. It's fun to shop for food.",
+   "We buy fruits and vegetables. We also get some snacks for later. I like to pick out the apples.",
+   "After we finish, we go to the checkout. The cashier scans the items. Then, we pay. We leave with a full bag of groceries."
+  ]
+ },
+ {
+  "id": "my-little-cat",
+  "title": "My Little Cat",
+  "title_cn": "我养的小猫",
+  "level": "A1",
+  "tag": "日常",
+  "paragraphs": [
+   "I have a little cat. She is black. She is one year old. Her name is Mimi. I love her very much.",
+   "Every day, I feed Mimi in the morning. She likes fish. I give her milk in the evening. She likes to drink milk. In the afternoon, she sleeps on my bed.",
+   "Sometimes, Mimi makes noise. I take her to the garden. She runs and plays with other cats. I watch her. I am happy."
+  ]
+ },
+ {
+  "id": "i-took-the-wrong-bus",
+  "title": "I Took the Wrong Bus",
+  "title_cn": "坐错车了",
+  "level": "A1",
+  "tag": "出行",
+  "paragraphs": [
+   "Yesterday, I took the bus to work. I got on the wrong bus. I should take bus number 10, but I took bus number 20. I said, ‘Oops, I made a mistake! ’",
+   "The bus number 20 took me to the park. I was late for work. My boss was angry. He said, ‘Why are you late? ’ I said, ‘I took the wrong bus. ’",
+   "In the afternoon, I took the right bus. I was on time. I said, ‘I will not make the same mistake again. ’"
+  ]
+ },
+ {
+  "id": "how-i-learn-english",
+  "title": "How I Learn English",
+  "title_cn": "我学英语的方法",
+  "level": "A1",
+  "tag": "学习",
+  "paragraphs": [
+   "I like to learn English. I read English books every day. I read for 30 minutes in the morning. I read about animals. I like to learn new words. I write them in my notebook.",
+   "I also listen to English songs. I listen for an hour in the evening. The songs are about love. I can learn the words and the melody. I like to sing along.",
+   "Sometimes, I watch English movies. I watch for two hours in the afternoon. The movies are about adventures. I learn new phrases. I understand more. I enjoy learning."
+  ]
+ },
+ {
+  "id": "a2-work",
+  "title": "A2 Work: 一次失败的汇报",
+  "title_cn": "A2 工作：一次失败的汇报",
+  "level": "A2",
+  "tag": "工作",
+  "paragraphs": [
+   "Last Monday, I had a meeting with my boss. I tried to explain the project. But I forgot some important details. Boss said, 'Next time, prepare better.'",
+   "I felt really bad. I went home and cried. I thought I should work harder.",
+   "I promised myself to learn more about the project. Next Monday, I did a great job. Boss was happy and gave me a raise."
+  ]
+ },
+ {
+  "id": "a2-work",
+  "title": "A2 Work: 和新同事吃午饭",
+  "title_cn": "A2 工作：和新同事吃午饭",
+  "level": "A2",
+  "tag": "工作",
+  "paragraphs": [
+   "Today, I had lunch with my new colleague, Alex. He works in the marketing department. We met at the café near the office. It’s a nice place with good coffee.",
+   "Alex is friendly. We talked about work and hobbies. He likes playing basketball. I told him I enjoy reading books. We had a great time together.",
+   "After lunch, we agreed to have more meetings like this. I feel more comfortable now, because I know someone in the company."
+  ]
+ },
+ {
+  "id": "a2-renting",
+  "title": "A2 Renting: 看房子",
+  "title_cn": "A2 租房：看房子",
+  "level": "A2",
+  "tag": "租房",
+  "paragraphs": [
+   "Last weekend, I went to see a new apartment. It’s in the city center. The landlord, Mr. Zhang, showed me around.",
+   "The apartment is small but tidy. It has one bedroom and a living room. The living room has a small sofa and a TV. The bedroom has a bed and a closet. The kitchen is small but has everything I need.",
+   "Mr. Zhang said the rent is reasonable. I felt happy. I liked the apartment and decided to sign the lease. We agreed to move in next month."
+  ]
+ },
+ {
+  "id": "item",
+  "title": "去看牙医",
+  "title_cn": "去看牙医",
+  "level": "A2",
+  "tag": "健康",
+  "paragraphs": [
+   "Yesterday, I went to the dentist. I was scared. The dentist is a nice old man. He asked about my teeth. I told him about my toothache. He said I needed a cleaning. After the cleaning, my teeth felt better.",
+   "We went to the waiting room. There were other people. Some were reading. Others were waiting for their turn. The dentist came back. He said the cleaning went well. He gave me some toothpaste. I took it home. I'm feeling better now."
+  ]
+ },
+ {
+  "id": "item",
+  "title": "朋友的生日聚会",
+  "title_cn": "朋友的生日聚会",
+  "level": "A2",
+  "tag": "社交",
+  "paragraphs": [
+   "Last Saturday, my friend Lucy had a birthday party. She invited me and other friends. We all went to her house. The party was at 7:00 p.m. There were many games. We played hide and seek. I won a prize. We also had a big cake. It was chocolate. Everyone sang 'Happy Birthday'. Lucy was very happy. We had a good time.",
+   "Before we left, we took photos. We stood in a line. The camera flashed. Then we said goodbye. I went home. I told Lucy how much I enjoyed the party. I will remember the fun night."
+  ]
+ },
+ {
+  "id": "returning-a-t-shirt",
+  "title": "Returning a T-shirt",
+  "title_cn": "退一件衣服",
+  "level": "A2",
+  "tag": "购物",
+  "paragraphs": [
+   "I went to the store last weekend. I wanted to return a t-shirt. I bought it online last month. It was too small. I wore it for only two days. I called the store first. They told me to bring it back. The shop assistant was very friendly. She helped me with the return easily.",
+   "I took the t-shirt, the receipt, and the packaging. I showed them to the shop assistant. She checked the receipt and the size. She said it was okay. I got a full refund. I left the store feeling happy. I learned how to return things.",
+   "It was a good experience. I followed the steps. I talked to the shop assistant. I got my money back. Next time, I will check the size before buying."
+  ]
+ },
+ {
+  "id": "making-coffee",
+  "title": "Making Coffee",
+  "title_cn": "学做咖啡",
+  "level": "A2",
+  "tag": "生活",
+  "paragraphs": [
+   "Last Tuesday, I decided to learn how to make coffee. I wanted a nice morning drink. I read an online guide. It showed how to use a coffee maker. I bought some coffee beans. I also got a coffee machine. I followed the instructions. I put the beans in the machine. I turned it on. The coffee machine started making coffee. It took about 15 minutes. The coffee tasted good. I enjoyed my first cup.",
+   "After making the coffee, I cleaned the machine. I used a cloth to wipe it. I also emptied the used coffee grounds. I put the machine back. I felt proud. I made my own coffee. I didn't have to go to a café.",
+   "Now, I make coffee every morning. It takes time, but it's worth it. I enjoy the process. I like the smell of fresh coffee. I also like the taste. I learned a new skill. I can make coffee for my friends too."
+  ]
+ },
+ {
+  "id": "how-to-practice-speaking",
+  "title": "How to Practice Speaking",
+  "title_cn": "如何练习口语",
+  "level": "B1",
+  "tag": "学习",
+  "paragraphs": [
+   "Every day, I practice speaking with my friend. We usually meet at the park. I tell him about my day at work. He shares his experiences too. This helps me improve.",
+   "Sometimes, I watch English movies. I try to repeat what the actors say. It sounds funny sometimes. But it really helps me practice.",
+   "I also use language exchange apps. I find language partners online. We talk about common topics like food and movies. This way, I learn new words and expressions."
+  ]
+ },
+ {
+  "id": "shared-bicycles",
+  "title": "Shared Bicycles",
+  "title_cn": "共享单车",
+  "level": "B1",
+  "tag": "社会",
+  "paragraphs": [
+   "In our city, shared bicycles are very popular. They can be found everywhere, especially near the subway stations. People use them to travel short distances.",
+   "Yesterday, I rode a shared bike to the park. It was easy to find one and the app worked well. I rode for about an hour and enjoyed the fresh air.",
+   "Shared bicycles have changed how people move around. They are cheap and good for the environment. But sometimes, there are too many bikes and the roads can get crowded."
+  ]
+ },
+ {
+  "id": "traveling-alone",
+  "title": "Traveling Alone",
+  "title_cn": "一个人的旅行",
+  "level": "B1",
+  "tag": "旅行",
+  "paragraphs": [
+   "Last summer, I went on a solo trip to Japan. I stayed in a small city and explored the local culture. It was exciting to meet new people.",
+   "In the morning, I visited a local temple. It was peaceful and beautiful. In the evening, I tried many kinds of Japanese food. Each dish was delicious.",
+   "Traveling alone taught me to be independent. I made my own plans and decisions. It was challenging but also very rewarding."
+  ]
+ },
+ {
+  "id": "the-benefits-of-early-sleep",
+  "title": "The Benefits of Early Sleep",
+  "title_cn": "早睡的好处",
+  "level": "B1",
+  "tag": "健康",
+  "paragraphs": [
+   "Every night, I try to go to bed early. At nine o'clock, I turn off the lights and read a book. This helps me relax. The next morning, I feel much better.",
+   "Sleeping early gives me more energy during the day. I can think clearly and do my homework without feeling tired. I also have time to exercise and play sports. It makes me healthier overall.",
+   "Sometimes, I stay up late and feel terrible the next day. My head hurts and I don't want to do anything. That's why early sleep is so important. It's a simple habit with big benefits."
+  ]
+ },
+ {
+  "id": "what-smartphones-have-changed",
+  "title": "What Smartphones Have Changed",
+  "title_cn": "手机改变了什么",
+  "level": "B1",
+  "tag": "科技",
+  "paragraphs": [
+   "Smartphones have changed everything. Before I got one, I would just check my phone every few minutes. Now, I use it for everything. I can take pictures, send messages, and watch videos. It's like having a little computer in my pocket.",
+   "Smartphones have made life easier. I can order food, book travel tickets, and pay bills all from my phone. I never need to carry a wallet or a calendar. It's convenient to have all this information at my fingertips.",
+   "But smartphones have also changed how we communicate. Now, I can talk to friends and family who live far away. I can video call and see them in real time. This has made it easier to stay in touch, even if we are in different places."
+  ]
+ },
+ {
+  "id": "my-favorite-breakfast",
+  "title": "My Favorite Breakfast",
+  "title_cn": "我最喜欢的早餐",
+  "level": "A1",
+  "tag": "饮食",
+  "paragraphs": [
+   "I love eating cereal in the morning. I pour it into a bowl and add some milk. It's easy and quick. I usually eat it with a banana. The banana is sweet and gives me energy.",
+   "Sometimes, I have pancakes. I cook them on the stove and add some syrup on top. They are delicious and fill me up. I often eat them with a glass of orange juice. It's a perfect combination.",
+   "I don't like eating toast or eggs. They are not as tasty for me. I prefer cereal or pancakes. These are my favorite breakfast foods. I enjoy eating them and start my day with a smile."
+  ]
+ },
+ {
+  "id": "my-first-phone-call-in-english",
+  "title": "My First Phone Call in English",
+  "title_cn": "第一次用英语打电话",
+  "level": "A2",
+  "tag": "social",
+  "paragraphs": [
+   "Last week, I had to call a friend. I decided to practice my English. I called her at 7 o'clock in the evening. We talked about our weekend plans.",
+   "I was a little nervous. But after a few minutes, I felt more relaxed. She was really helpful, giving me good advice. We said goodbye at 7:30. I was happy with my call.",
+   "Now I feel more confident in using English in daily conversations."
+  ]
+ },
+ {
+  "id": "the-day-before-the-interview",
+  "title": "The Day Before the Interview",
+  "title_cn": "面试前一天",
+  "level": "B1",
+  "tag": "career",
+  "paragraphs": [
+   "It was the day before my important job interview. I woke up early, feeling a bit nervous. I wanted to make sure I was well-prepared.",
+   "I went over my resume and practice answering questions. I also checked my suit and ironed it carefully. At night, I tried to relax by reading a book.",
+   "That night, I had a good sleep. I felt ready for the next day. The interview went well. I was happy with how I did."
+  ]
+ },
+ {
+  "id": "rainy-day",
+  "title": "Rainy Day",
+  "title_cn": "下雨天",
+  "level": "A1",
+  "tag": "weather",
+  "paragraphs": [
+   "It was a rainy day today. I woke up and opened the window. The rain was pouring. I decided to stay in and read a book.",
+   "I had a cup of tea and enjoyed the calmness. It was a good day to do some reading and relax. I felt peaceful and quiet.",
+   "In the afternoon, the rain stopped. I went out for a short walk. The world looked so different and fresh after the rain."
+  ]
+ }
+]

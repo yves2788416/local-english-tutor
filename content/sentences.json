@@ -1,0 +1,1154 @@
+[
+ {
+  "text": "My brother is three years older.",
+  "cn": "我哥哥比我大三岁。",
+  "focus": "th 音",
+  "level": "A1"
+ },
+ {
+  "text": "I think this is the third time.",
+  "cn": "我觉得这是第三次了。",
+  "focus": "th 音",
+  "level": "A2"
+ },
+ {
+  "text": "Is that the thing you were looking for?",
+  "cn": "那是你要找的东西吗？",
+  "focus": "th 音",
+  "level": "A2"
+ },
+ {
+  "text": "Thank you for thinking of me.",
+  "cn": "谢谢你想到我。",
+  "focus": "th 音",
+  "level": "A2"
+ },
+ {
+  "text": "The bath is filled with hot water.",
+  "cn": "浴缸里装满了热水。",
+  "focus": "th 音",
+  "level": "A2"
+ },
+ {
+  "text": "The cat is sitting on the mat.",
+  "cn": "那只猫坐在垫子上。",
+  "focus": "th 音",
+  "level": "A2"
+ },
+ {
+  "text": "The thin man put his thick book on the thick table.",
+  "cn": "那个瘦子把厚厚的书放在厚实的桌子上。",
+  "focus": "th 音",
+  "level": "A2"
+ },
+ {
+  "text": "The weather is better this Thursday.",
+  "cn": "这周四天气好些。",
+  "focus": "th 音",
+  "level": "A2"
+ },
+ {
+  "text": "The weather is usually hot in the thick of summer.",
+  "cn": "炎热的夏季天气通常都很热。",
+  "focus": "th 音",
+  "level": "A2"
+ },
+ {
+  "text": "They both went through the tunnel.",
+  "cn": "他们俩都穿过了隧道。",
+  "focus": "th 音",
+  "level": "A2"
+ },
+ {
+  "text": "They think the thick rope is strong enough.",
+  "cn": "他们认为那根粗绳子足够坚固。",
+  "focus": "th 音",
+  "level": "A2"
+ },
+ {
+  "text": "They went through the thick forest.",
+  "cn": "他们穿过茂密的森林。",
+  "focus": "th 音",
+  "level": "A2"
+ },
+ {
+  "text": "Please read the report right now.",
+  "cn": "请现在就念那份报告。",
+  "focus": "r 音",
+  "level": "A2"
+ },
+ {
+  "text": "Red roses grow in our garden.",
+  "cn": "红玫瑰长在我们花园里。",
+  "focus": "r 音",
+  "level": "A2"
+ },
+ {
+  "text": "Remember to bring your umbrella.",
+  "cn": "记得带伞。",
+  "focus": "r 音",
+  "level": "A2"
+ },
+ {
+  "text": "The river runs around the village.",
+  "cn": "这条河绕过村子。",
+  "focus": "r 音",
+  "level": "A2"
+ },
+ {
+  "text": "She really enjoys running in the rain.",
+  "cn": "她真的很喜欢雨中跑步。",
+  "focus": "r 音",
+  "level": "B1"
+ },
+ {
+  "text": "He usually talks a lot.",
+  "cn": "他通常话很多。",
+  "focus": "l 音",
+  "level": "A1"
+ },
+ {
+  "text": "I like to walk in the park.",
+  "cn": "我喜欢在公园里散步。",
+  "focus": "l 音",
+  "level": "A1"
+ },
+ {
+  "text": "I'll call you later, Lily.",
+  "cn": "丽丽，我晚点打给你。",
+  "focus": "l 音",
+  "level": "A1"
+ },
+ {
+  "text": "Look at the blackboard, please.",
+  "cn": "请看黑板。",
+  "focus": "l 音",
+  "level": "A1"
+ },
+ {
+  "text": "Look at the little blue ball.",
+  "cn": "看那个蓝色的小球。",
+  "focus": "l 音",
+  "level": "A1"
+ },
+ {
+  "text": "Please fill the glass with water.",
+  "cn": "请把杯子倒满水。",
+  "focus": "l 音",
+  "level": "A1"
+ },
+ {
+  "text": "She always tells interesting stories.",
+  "cn": "她总是讲有趣的故事。",
+  "focus": "l 音",
+  "level": "A1"
+ },
+ {
+  "text": "The tall boy likes to climb the small hill.",
+  "cn": "那个高个子男孩喜欢爬小山。",
+  "focus": "l 音",
+  "level": "A1"
+ },
+ {
+  "text": "Lily loves listening to light music.",
+  "cn": "丽丽喜欢听轻音乐。",
+  "focus": "l 音",
+  "level": "A2"
+ },
+ {
+  "text": "The long line moved slowly.",
+  "cn": "长长的队伍慢慢移动。",
+  "focus": "l 音",
+  "level": "A2"
+ },
+ {
+  "text": "Everyone waved when the van arrived.",
+  "cn": "面包车到时大家都挥手。",
+  "focus": "v / w 对比",
+  "level": "A2"
+ },
+ {
+  "text": "Have a wonderful weekend with your family.",
+  "cn": "和家人过个愉快的周末。",
+  "focus": "v / w 对比",
+  "level": "A2"
+ },
+ {
+  "text": "The wind was very strong last night.",
+  "cn": "昨晚风很大。",
+  "focus": "v / w 对比",
+  "level": "A2"
+ },
+ {
+  "text": "Victor will wait by the window.",
+  "cn": "维克托会在窗边等。",
+  "focus": "v / w 对比",
+  "level": "A2"
+ },
+ {
+  "text": "We want to visit a very big villa.",
+  "cn": "我们想参观一栋很大的别墅。",
+  "focus": "v / w 对比",
+  "level": "A2"
+ },
+ {
+  "text": "Please sit in that green seat.",
+  "cn": "请坐那个绿座位。",
+  "focus": "短音 i 与长音 iː",
+  "level": "A1"
+ },
+ {
+  "text": "Did you see the big league game?",
+  "cn": "你看那场大联盟比赛了吗？",
+  "focus": "短音 i 与长音 iː",
+  "level": "A2"
+ },
+ {
+  "text": "Fill the cup before you feel thirsty.",
+  "cn": "渴之前先把杯子倒满。",
+  "focus": "短音 i 与长音 iː",
+  "level": "A2"
+ },
+ {
+  "text": "I live here, but I leave at six.",
+  "cn": "我住这儿，但六点就走。",
+  "focus": "短音 i 与长音 iː",
+  "level": "A2"
+ },
+ {
+  "text": "This ship is full of sheep.",
+  "cn": "这艘船上装满了羊。",
+  "focus": "短音 i 与长音 iː",
+  "level": "A2"
+ },
+ {
+  "text": "He needed some rest after working.",
+  "cn": "工作后他需要休息。",
+  "focus": "-ed 结尾",
+  "level": "A2"
+ },
+ {
+  "text": "She needed a new coat.",
+  "cn": "她需要一件新外套。",
+  "focus": "-ed 结尾",
+  "level": "A2"
+ },
+ {
+  "text": "She wanted to rest after the trip.",
+  "cn": "旅行后她想休息。",
+  "focus": "-ed 结尾",
+  "level": "A2"
+ },
+ {
+  "text": "They agreed to stop arguing.",
+  "cn": "他们同意停止争吵。",
+  "focus": "-ed 结尾",
+  "level": "A2"
+ },
+ {
+  "text": "They laughed and talked for hours.",
+  "cn": "他们笑了聊了好几个小时。",
+  "focus": "-ed 结尾",
+  "level": "A2"
+ },
+ {
+  "text": "We needed more time to finish the project.",
+  "cn": "我们需要更多时间完成这个项目。",
+  "focus": "-ed 结尾",
+  "level": "A2"
+ },
+ {
+  "text": "We worked and played all day.",
+  "cn": "我们工作、玩了一整天。",
+  "focus": "-ed 结尾",
+  "level": "A2"
+ },
+ {
+  "text": "I finished, checked, and sent the report.",
+  "cn": "我完成、检查并发送了报告。",
+  "focus": "-ed 结尾",
+  "level": "B1"
+ },
+ {
+  "text": "I see some cars on the road.",
+  "cn": "我在路上看见了一些车。",
+  "focus": "词尾 -s / -es",
+  "level": "A1"
+ },
+ {
+  "text": "My friends bring snacks and drinks.",
+  "cn": "我朋友带了零食和饮料。",
+  "focus": "词尾 -s / -es",
+  "level": "A1"
+ },
+ {
+  "text": "She likes to watch movies on the weekends.",
+  "cn": "她喜欢在周末看电影。",
+  "focus": "词尾 -s / -es",
+  "level": "A1"
+ },
+ {
+  "text": "The kids usually finish their homework at school.",
+  "cn": "孩子们通常在学校完成他们的作业。",
+  "focus": "词尾 -s / -es",
+  "level": "A1"
+ },
+ {
+  "text": "They have lots of books in their library.",
+  "cn": "他们在他们的图书馆里有很多书。",
+  "focus": "词尾 -s / -es",
+  "level": "A1"
+ },
+ {
+  "text": "He watches games and washes dishes.",
+  "cn": "他看比赛、洗碗。",
+  "focus": "词尾 -s / -es",
+  "level": "A2"
+ },
+ {
+  "text": "She likes books, cats, and flowers.",
+  "cn": "她喜欢书、猫和花。",
+  "focus": "词尾 -s / -es",
+  "level": "A2"
+ },
+ {
+  "text": "The buses stop near the offices.",
+  "cn": "公交停在办公楼附近。",
+  "focus": "词尾 -s / -es",
+  "level": "A2"
+ },
+ {
+  "text": "Her explanation was very clear.",
+  "cn": "她的解释很清楚。",
+  "focus": "-tion / -sion",
+  "level": "A2"
+ },
+ {
+  "text": "She has a passion for painting and drawing.",
+  "cn": "她对绘画和素描充满热情。",
+  "focus": "-tion / -sion",
+  "level": "A2"
+ },
+ {
+  "text": "The company has a mission to provide good service.",
+  "cn": "公司有一个提供良好服务的使命。",
+  "focus": "-tion / -sion",
+  "level": "A2"
+ },
+ {
+  "text": "The station is next to the information desk.",
+  "cn": "车站在问讯台旁边。",
+  "focus": "-tion / -sion",
+  "level": "A2"
+ },
+ {
+  "text": "The television is on in the living room.",
+  "cn": "客厅的电视开着。",
+  "focus": "-tion / -sion",
+  "level": "A2"
+ },
+ {
+  "text": "They have a vision for the future that is very exciting.",
+  "cn": "他们对未来的愿景非常令人兴奋。",
+  "focus": "-tion / -sion",
+  "level": "A2"
+ },
+ {
+  "text": "This decision needs more discussion.",
+  "cn": "这个决定需要更多讨论。",
+  "focus": "-tion / -sion",
+  "level": "A2"
+ },
+ {
+  "text": "We have a tradition of celebrating holidays together.",
+  "cn": "我们有一个共同庆祝节日的传统。",
+  "focus": "-tion / -sion",
+  "level": "A2"
+ },
+ {
+  "text": "Spring is my favorite season.",
+  "cn": "春天是我最喜欢的季节。",
+  "focus": "词尾 l 与 -ng",
+  "level": "A1"
+ },
+ {
+  "text": "Nothing is wrong with a little singing.",
+  "cn": "唱唱歌没什么不好。",
+  "focus": "词尾 l 与 -ng",
+  "level": "A2"
+ },
+ {
+  "text": "Sing a song while you walk along the river.",
+  "cn": "沿河走的时候唱首歌。",
+  "focus": "词尾 l 与 -ng",
+  "level": "A2"
+ },
+ {
+  "text": "The long string is hanging from the ceiling.",
+  "cn": "长长的绳子从天花板垂下来。",
+  "focus": "词尾 l 与 -ng",
+  "level": "A2"
+ },
+ {
+  "text": "Can I get a large coffee, please?",
+  "cn": "请给我一杯大杯咖啡好吗？",
+  "focus": "点餐购物",
+  "level": "A1"
+ },
+ {
+  "text": "Can I have it to go?",
+  "cn": "可以打包带走吗？",
+  "focus": "点餐购物",
+  "level": "A1"
+ },
+ {
+  "text": "Can we meet at three tomorrow?",
+  "cn": "我们明天三点见可以吗？",
+  "focus": "工作沟通",
+  "level": "A1"
+ },
+ {
+  "text": "Can you hear me now?",
+  "cn": "现在能听到吗？",
+  "focus": "电话与线上",
+  "level": "A1"
+ },
+ {
+  "text": "Could I have the bill, please?",
+  "cn": "可以给我账单吗？",
+  "focus": "点餐购物",
+  "level": "A1"
+ },
+ {
+  "text": "Could you help me find a restaurant?",
+  "cn": "你能帮我找一家餐馆吗？",
+  "focus": "问路与出行",
+  "level": "A1"
+ },
+ {
+  "text": "Could you recommend a good hotel?",
+  "cn": "你能推荐一家好的旅馆吗？",
+  "focus": "问路与出行",
+  "level": "A1"
+ },
+ {
+  "text": "Do you take cards?",
+  "cn": "你们能刷卡吗？",
+  "focus": "点餐购物",
+  "level": "A1"
+ },
+ {
+  "text": "Excuse me, can you tell me where the post office is?",
+  "cn": "打扰一下，你能告诉我邮局在哪里吗？",
+  "focus": "问路与出行",
+  "level": "A1"
+ },
+ {
+  "text": "Excuse me, how do I get to the station?",
+  "cn": "打扰一下，车站怎么走？",
+  "focus": "出行",
+  "level": "A1"
+ },
+ {
+  "text": "Good morning! How's it going today?",
+  "cn": "早上好，今天过得怎么样？",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "Have a good day at work.",
+  "cn": "今天上班顺利。",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "Have a nice day!",
+  "cn": "祝你今天愉快！",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "Hello, how are you today?",
+  "cn": "你好，你今天怎么样？",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "Hi, nice to see you again.",
+  "cn": "嗨，很高兴又见到你。",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "How far is the bus stop from here?",
+  "cn": "这里的公交站有多远？",
+  "focus": "问路与出行",
+  "level": "A1"
+ },
+ {
+  "text": "How is your family doing?",
+  "cn": "你家人怎么样？",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "How much does this cost?",
+  "cn": "这个多少钱？",
+  "focus": "点餐购物",
+  "level": "A1"
+ },
+ {
+  "text": "How was your weekend?",
+  "cn": "你周末过得怎么样？",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "I feel much better now.",
+  "cn": "我现在感觉好多了。",
+  "focus": "表达感受",
+  "level": "A1"
+ },
+ {
+  "text": "I need to go to the train station.",
+  "cn": "我要去火车站。",
+  "focus": "问路与出行",
+  "level": "A1"
+ },
+ {
+  "text": "I work well in a team.",
+  "cn": "我团队合作得不错。",
+  "focus": "面试常用",
+  "level": "A1"
+ },
+ {
+  "text": "I'd like a table for two.",
+  "cn": "我想要一张两人桌。",
+  "focus": "点餐购物",
+  "level": "A1"
+ },
+ {
+  "text": "I'll take this one, thanks.",
+  "cn": "我要这个，谢谢。",
+  "focus": "点餐购物",
+  "level": "A1"
+ },
+ {
+  "text": "I'm doing well, thanks. And you?",
+  "cn": "我挺好的，谢谢。你呢？",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "I'm fine, thanks. How about you?",
+  "cn": "我很好，谢谢。你呢？",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "I'm freezing. Let's go inside.",
+  "cn": "我快冻死了，我们进去吧。",
+  "focus": "表达感受",
+  "level": "A1"
+ },
+ {
+  "text": "I'm really tired today.",
+  "cn": "我今天真的很累。",
+  "focus": "表达感受",
+  "level": "A1"
+ },
+ {
+  "text": "I'm so happy for you.",
+  "cn": "我真为你高兴。",
+  "focus": "表达感受",
+  "level": "A1"
+ },
+ {
+  "text": "I'm so hungry I could eat anything.",
+  "cn": "我饿得什么都能吃。",
+  "focus": "表达感受",
+  "level": "A1"
+ },
+ {
+  "text": "Is it far from here?",
+  "cn": "离这里远吗？",
+  "focus": "出行",
+  "level": "A1"
+ },
+ {
+  "text": "Is there a subway station nearby?",
+  "cn": "附近有地铁站吗？",
+  "focus": "问路与出行",
+  "level": "A1"
+ },
+ {
+  "text": "Is this seat taken?",
+  "cn": "这个位子有人吗？",
+  "focus": "出行",
+  "level": "A1"
+ },
+ {
+  "text": "It was nice seeing you.",
+  "cn": "见到你很高兴。",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "It's a beautiful day, isn't it?",
+  "cn": "天气真好，不是吗？",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "It's a lovely day, isn't it?",
+  "cn": "今天天气真好，是吧？",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "Just a glass of water for me.",
+  "cn": "给我一杯水就好。",
+  "focus": "点餐购物",
+  "level": "A1"
+ },
+ {
+  "text": "Keep the change.",
+  "cn": "零钱不用找了。",
+  "focus": "点餐购物",
+  "level": "A1"
+ },
+ {
+  "text": "Let's catch up sometime.",
+  "cn": "我们找个时间聚聚。",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "No onions, please.",
+  "cn": "不要洋葱，谢谢。",
+  "focus": "点餐购物",
+  "level": "A1"
+ },
+ {
+  "text": "Same to you, and you?",
+  "cn": "你也一样，你呢？",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "See you later then.",
+  "cn": "那我们一会儿见。",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "See you tomorrow. Take care!",
+  "cn": "明天见，保重！",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "Sorry I'm a little late.",
+  "cn": "抱歉我有点迟到了。",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "Thanks for calling. Have a good day.",
+  "cn": "谢谢来电，祝你愉快。",
+  "focus": "电话与线上",
+  "level": "A1"
+ },
+ {
+  "text": "There is a taxi stand over there.",
+  "cn": "那边有一个出租车停靠点。",
+  "focus": "问路与出行",
+  "level": "A1"
+ },
+ {
+  "text": "This is really good.",
+  "cn": "这个真好吃。",
+  "focus": "表达感受",
+  "level": "A1"
+ },
+ {
+  "text": "What do you recommend?",
+  "cn": "你推荐什么？",
+  "focus": "点餐购物",
+  "level": "A1"
+ },
+ {
+  "text": "What's up, old friend?",
+  "cn": "老朋友，最近怎么样？",
+  "focus": "日常寒暄",
+  "level": "A1"
+ },
+ {
+  "text": "Where can I get a bus to the airport?",
+  "cn": "我要去哪里坐公交车去机场？",
+  "focus": "问路与出行",
+  "level": "A1"
+ },
+ {
+  "text": "You should get some rest.",
+  "cn": "你应该休息一下。",
+  "focus": "请求与建议",
+  "level": "A1"
+ },
+ {
+  "text": "Can I ask a quick question?",
+  "cn": "我能问个小问题吗？",
+  "focus": "工作沟通",
+  "level": "A2"
+ },
+ {
+  "text": "Can I call you back in ten minutes?",
+  "cn": "我十分钟后打给你好吗？",
+  "focus": "电话与线上",
+  "level": "A2"
+ },
+ {
+  "text": "Can I try this on?",
+  "cn": "我可以试穿吗？",
+  "focus": "点餐购物",
+  "level": "A2"
+ },
+ {
+  "text": "Can you pass me the salt, please?",
+  "cn": "你能把盐递给我吗？",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "Could I get a receipt?",
+  "cn": "能给我一张收据吗？",
+  "focus": "点餐购物",
+  "level": "A2"
+ },
+ {
+  "text": "Could I speak to Anna, please?",
+  "cn": "请问安娜在吗？",
+  "focus": "电话与线上",
+  "level": "A2"
+ },
+ {
+  "text": "Could we push the meeting to Friday?",
+  "cn": "会议能推到周五吗？",
+  "focus": "工作沟通",
+  "level": "A2"
+ },
+ {
+  "text": "Could you give me a hand with this?",
+  "cn": "这个能帮我一下吗？",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "Could you hold on a second?",
+  "cn": "能稍等一下吗？",
+  "focus": "电话与线上",
+  "level": "A2"
+ },
+ {
+  "text": "Could you pull over here, please?",
+  "cn": "能在这儿停一下吗？",
+  "focus": "出行",
+  "level": "A2"
+ },
+ {
+  "text": "Could you say that again, please?",
+  "cn": "你能再说一遍吗？",
+  "focus": "日常寒暄",
+  "level": "A2"
+ },
+ {
+  "text": "Could you slow down a bit?",
+  "cn": "你能说慢一点吗？",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "Could you take a look at this?",
+  "cn": "你能看一下这个吗？",
+  "focus": "工作沟通",
+  "level": "A2"
+ },
+ {
+  "text": "Could you take me to the airport?",
+  "cn": "能送我去机场吗？",
+  "focus": "出行",
+  "level": "A2"
+ },
+ {
+  "text": "Could you turn down the music a bit?",
+  "cn": "能把音乐调小一点吗？",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "Could you write that down for me?",
+  "cn": "你能帮我写下来吗？",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "Do you have this in a medium?",
+  "cn": "这个有中号吗？",
+  "focus": "点餐购物",
+  "level": "A2"
+ },
+ {
+  "text": "Do you mind if I sit here?",
+  "cn": "我坐这儿行吗？",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "Do you mind if I use your phone?",
+  "cn": "我可以借用你的手机吗？",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "Does this bus stop at the hospital?",
+  "cn": "这趟车停医院吗？",
+  "focus": "出行",
+  "level": "A2"
+ },
+ {
+  "text": "Hello, this is Wei speaking.",
+  "cn": "你好，我是伟。",
+  "focus": "电话与线上",
+  "level": "A2"
+ },
+ {
+  "text": "How about going to the movies tonight?",
+  "cn": "今晚去看电影怎么样？",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "How do I get to gate twelve?",
+  "cn": "12 号登机口怎么走？",
+  "focus": "出行",
+  "level": "A2"
+ },
+ {
+  "text": "How long does it take to get there?",
+  "cn": "到那儿要多久？",
+  "focus": "出行",
+  "level": "A2"
+ },
+ {
+  "text": "I can start from next Monday.",
+  "cn": "我下周一可以入职。",
+  "focus": "面试常用",
+  "level": "A2"
+ },
+ {
+  "text": "I feel a little down today.",
+  "cn": "我今天有点低落。",
+  "focus": "表达感受",
+  "level": "A2"
+ },
+ {
+  "text": "I have one bag to check.",
+  "cn": "我有一件行李要托运。",
+  "focus": "出行",
+  "level": "A2"
+ },
+ {
+  "text": "I have two years of experience in this field.",
+  "cn": "我在这个领域有两年经验。",
+  "focus": "面试常用",
+  "level": "A2"
+ },
+ {
+  "text": "I just got back from a trip.",
+  "cn": "我刚旅行回来。",
+  "focus": "日常寒暄",
+  "level": "A2"
+ },
+ {
+  "text": "I need a ticket to the city center.",
+  "cn": "我要一张到市中心的票。",
+  "focus": "出行",
+  "level": "A2"
+ },
+ {
+  "text": "I think I've taken a wrong turn.",
+  "cn": "我好像走错路了。",
+  "focus": "出行",
+  "level": "A2"
+ },
+ {
+  "text": "I'd like to know more about the role.",
+  "cn": "我想多了解一下这个岗位。",
+  "focus": "面试常用",
+  "level": "A2"
+ },
+ {
+  "text": "I'd like to return this, please.",
+  "cn": "我想退一下这个。",
+  "focus": "点餐购物",
+  "level": "A2"
+ },
+ {
+  "text": "I'd suggest booking a table first.",
+  "cn": "我建议先订位。",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "I'll follow up by email.",
+  "cn": "我邮件跟进。",
+  "focus": "工作沟通",
+  "level": "A2"
+ },
+ {
+  "text": "I'll send it to you by five.",
+  "cn": "我五点前发给你。",
+  "focus": "工作沟通",
+  "level": "A2"
+ },
+ {
+  "text": "I'll take care of it today.",
+  "cn": "我今天处理掉。",
+  "focus": "工作沟通",
+  "level": "A2"
+ },
+ {
+  "text": "I'm a bit nervous about the test.",
+  "cn": "我对考试有点紧张。",
+  "focus": "表达感受",
+  "level": "A2"
+ },
+ {
+  "text": "I'm not sure about that.",
+  "cn": "这个我不太确定。",
+  "focus": "表达感受",
+  "level": "A2"
+ },
+ {
+  "text": "I'm really looking forward to it.",
+  "cn": "我真的很期待。",
+  "focus": "表达感受",
+  "level": "A2"
+ },
+ {
+  "text": "I'm sorry, I didn't catch that.",
+  "cn": "抱歉，我没听清。",
+  "focus": "日常寒暄",
+  "level": "A2"
+ },
+ {
+  "text": "I'm working on the report right now.",
+  "cn": "我现在正在做那份报告。",
+  "focus": "工作沟通",
+  "level": "A2"
+ },
+ {
+  "text": "Is there anything cheaper?",
+  "cn": "有便宜一点的吗？",
+  "focus": "点餐购物",
+  "level": "A2"
+ },
+ {
+  "text": "Let me know if you need anything.",
+  "cn": "需要什么就告诉我。",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "Let me share my screen.",
+  "cn": "我共享一下屏幕。",
+  "focus": "工作沟通",
+  "level": "A2"
+ },
+ {
+  "text": "Let's catch up over coffee sometime.",
+  "cn": "我们找个时间喝咖啡聊聊。",
+  "focus": "日常寒暄",
+  "level": "A2"
+ },
+ {
+  "text": "Let's have some coffee, shall we?",
+  "cn": "我们喝点咖啡怎么样？",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "Long time no see. How have you been?",
+  "cn": "好久不见，你最近怎么样？",
+  "focus": "日常寒暄",
+  "level": "A2"
+ },
+ {
+  "text": "May I borrow your dictionary?",
+  "cn": "我可以借用一下你的字典吗？",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "Maybe we could meet earlier.",
+  "cn": "也许我们可以早点见。",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "My strength is solving problems quickly.",
+  "cn": "我的优势是解决题快。",
+  "focus": "面试常用",
+  "level": "A2"
+ },
+ {
+  "text": "Sorry, I'm swamped this week.",
+  "cn": "抱歉，我这周忙疯了。",
+  "focus": "工作沟通",
+  "level": "A2"
+ },
+ {
+  "text": "Sorry, you're breaking up.",
+  "cn": "不好意思，你那边断断续续的。",
+  "focus": "电话与线上",
+  "level": "A2"
+ },
+ {
+  "text": "Sorry, you're on mute.",
+  "cn": "不好意思，你静音了。",
+  "focus": "工作沟通",
+  "level": "A2"
+ },
+ {
+  "text": "Thanks for your time today.",
+  "cn": "谢谢您今天的时间。",
+  "focus": "面试常用",
+  "level": "A2"
+ },
+ {
+  "text": "That made my day.",
+  "cn": "这让我开心了一整天。",
+  "focus": "表达感受",
+  "level": "A2"
+ },
+ {
+  "text": "That sounds good to me.",
+  "cn": "我觉得可以。",
+  "focus": "工作沟通",
+  "level": "A2"
+ },
+ {
+  "text": "That sounds great. Tell me more.",
+  "cn": "听起来不错，多说点。",
+  "focus": "日常寒暄",
+  "level": "A2"
+ },
+ {
+  "text": "That's such a relief.",
+  "cn": "那我就放心了。",
+  "focus": "表达感受",
+  "level": "A2"
+ },
+ {
+  "text": "What have you been up to?",
+  "cn": "你最近在忙什么？",
+  "focus": "日常寒暄",
+  "level": "A2"
+ },
+ {
+  "text": "What time does the next train leave?",
+  "cn": "下一班火车几点开？",
+  "focus": "出行",
+  "level": "A2"
+ },
+ {
+  "text": "Where do I check in?",
+  "cn": "在哪里办登机？",
+  "focus": "出行",
+  "level": "A2"
+ },
+ {
+  "text": "Which line goes downtown?",
+  "cn": "哪条线去市中心？",
+  "focus": "出行",
+  "level": "A2"
+ },
+ {
+  "text": "Why don't we go for a walk?",
+  "cn": "我们去散步怎么样？",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "Why don't we try again tomorrow?",
+  "cn": "我们明天再试一次怎么样？",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "Would you mind closing the window?",
+  "cn": "你介意把窗户关上吗？",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "Would you mind opening the window?",
+  "cn": "你介意开一下窗吗？",
+  "focus": "请求与建议",
+  "level": "A2"
+ },
+ {
+  "text": "Any chance you could help me?",
+  "cn": "有没有可能帮我一下？",
+  "focus": "请求与建议",
+  "level": "B1"
+ },
+ {
+  "text": "Could you tell me about the team?",
+  "cn": "能介绍一下团队吗？",
+  "focus": "面试常用",
+  "level": "B1"
+ },
+ {
+  "text": "Have you thought about asking her?",
+  "cn": "你有没有想过问问她？",
+  "focus": "请求与建议",
+  "level": "B1"
+ },
+ {
+  "text": "I'm blocked on the design review.",
+  "cn": "我卡在设计评审这儿了。",
+  "focus": "工作沟通",
+  "level": "B1"
+ },
+ {
+  "text": "I'm calling about the job posting.",
+  "cn": "我是来问招聘的事的。",
+  "focus": "电话与线上",
+  "level": "B1"
+ },
+ {
+  "text": "I'm looking for a new challenge.",
+  "cn": "我想找一个新挑战。",
+  "focus": "面试常用",
+  "level": "B1"
+ },
+ {
+  "text": "Let me get back to you on that.",
+  "cn": "这个我回头答复你。",
+  "focus": "工作沟通",
+  "level": "B1"
+ },
+ {
+  "text": "Thanks for taking the time to meet me.",
+  "cn": "谢谢您抽时间见我。",
+  "focus": "面试常用",
+  "level": "B1"
+ },
+ {
+  "text": "That's a good question. Let me think.",
+  "cn": "这个问题很好，让我想想。",
+  "focus": "面试常用",
+  "level": "B1"
+ }
+]
