@@ -26,13 +26,15 @@ jobs:
           python-version: "3.11"
           cache: pip
 
-      # 只装离线测试真正需要的依赖。
-      # faster-whisper / edge-tts / pydub 在代码里都是函数内延迟导入，
-      # 跑自检和页面冒烟时用不到，装进来只会让 CI 慢好几分钟。
+      # 装齐全的运行时依赖，只有语音识别（faster-whisper + CTranslate2）除外：
+      # 它有一百多 MB，而 core/asr.py 只在函数内部延迟导入、并且用 is_available()
+      # 做了兜底，跑自检和页面冒烟时用不到。
+      # 注意 python-docx 不能省：精读文库页在渲染时就会生成 Word 文档。
       - name: 安装依赖
         run: |
           python -m pip install --upgrade pip
-          pip install "streamlit>=1.57,<2" "pandas>=2.0" "numpy>=1.24" "requests>=2.28"
+          pip install "streamlit>=1.57,<2" "pandas>=2.0" "numpy>=1.24" "requests>=2.28" \
+                      "python-docx>=1.1" "pydub>=0.25" "edge-tts>=7.0"
 
       - name: 核心链路自检（内容 / 建库 / SRS / 评分 / 计划）
         run: python tools/selftest.py --no-model
